@@ -1,0 +1,44 @@
+name: tea_doctor_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # AI මොඩල් එක රන් කරන්න
+  tflite_v2: ^1.0.0
+  image_picker: ^1.0.4
+  permission_handler: ^11.3.1  
+   
+   
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # මෙන්න මේක තියෙන්න ඕනේ flutter_test එකට සමාන්තරව
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets ටික මෙතන තියෙන්නේ
+  assets:
+    - assets/tea_model.tflite
+    - assets/labels.txt
+    - assets/icon/icon.png
+
+# App Icon එක හදන සැකසුම් (මේක පේළියේ මුලම තියෙන්න ඕනේ)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21
